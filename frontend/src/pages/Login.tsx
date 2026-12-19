@@ -47,7 +47,7 @@ export default function Login() {
             <Logo size={38} />
             <div>
               <div style={{ color: '#fff', fontWeight: 700, fontSize: 20 }}>UyumNet</div>
-              <div style={{ fontSize: 12, color: '#8fa6c2' }}>Kurumsal Sürdürülebilirlik, Uygunluk ve İzlenebilirlik Platformu</div>
+              <div style={{ fontSize: 12, color: '#94bfa5' }}>Kurumsal Sürdürülebilirlik, Uygunluk ve İzlenebilirlik Platformu</div>
             </div>
           </div>
           <h1>Enerji, su, atık ve tedarikçi uygunluk beyanlarını tek bir denetlenebilir kayıtta toplayın.</h1>
@@ -56,13 +56,13 @@ export default function Login() {
             süreçlerini e-posta ve tablo karmaşasından çıkaran kurumsal portal.
           </p>
           <ul style={{ listStyle: 'none', padding: 0, marginTop: 28 }}>
-            <li className="row"><FileCheck2 size={17} color="#7fb3e6" /> Taslak → Onay → Karar iş akışı ve görevler ayrılığı</li>
-            <li className="row"><Fingerprint size={17} color="#7fb3e6" /> SHA-256 özetli, sürümlü kanıt belgeleri</li>
-            <li className="row"><ShieldCheck size={17} color="#7fb3e6" /> Hash zincirli, değiştirilemez denetim izi</li>
-            <li className="row"><Link2 size={17} color="#7fb3e6" /> Tedarikçiler için tek seferlik güvenli bağlantılar</li>
+            <li className="row"><FileCheck2 size={17} color="#86efac" /> Taslak → Onay → Karar iş akışı ve görevler ayrılığı</li>
+            <li className="row"><Fingerprint size={17} color="#86efac" /> SHA-256 özetli, sürümlü kanıt belgeleri</li>
+            <li className="row"><ShieldCheck size={17} color="#86efac" /> Hash zincirli, değiştirilemez denetim izi</li>
+            <li className="row"><Link2 size={17} color="#86efac" /> Tedarikçiler için tek seferlik güvenli bağlantılar</li>
           </ul>
         </div>
-        <div style={{ fontSize: 12, color: '#6f88a8' }}>© 2026 UyumNet · Gösterim ortamı — tüm kurum ve kişi verileri kurgusaldır.</div>
+        <div style={{ fontSize: 12, color: '#6f9c80' }}>© 2026 UyumNet · Gösterim ortamı — tüm kurum ve kişi verileri kurgusaldır.</div>
       </aside>
 
       <main className="login-main">
