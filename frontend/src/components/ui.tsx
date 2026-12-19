@@ -180,7 +180,7 @@ export function BarChart({ data, unit }: { data: { label: string; value: number 
         const x = pad.l + step * i + (step - bw) / 2;
         return (
           <g key={d.label}>
-            <rect x={x} y={H - pad.b - h} width={bw} height={h} fill={i === data.length - 1 ? '#86c99f' : '#166534'} rx="2">
+            <rect x={x} y={H - pad.b - h} width={bw} height={h} fill={i === data.length - 1 ? '#86c99f' : '#1f9150'} rx="2">
               <title>{`${d.label}: ${fmtNum(d.value)} ${unit}`}</title>
             </rect>
             <text x={x + bw / 2} y={H - 8} textAnchor="middle">{d.label}</text>

@@ -55,10 +55,10 @@ export default function ExternalPortal() {
         <Logo />
         <div>
           <div style={{ fontWeight: 700 }}>UyumNet · Dış Paydaş Doğrulama Portalı</div>
-          <div style={{ fontSize: 12, color: '#94bfa5' }}>{info?.organization_name ?? 'Güvenli bağlantı'}</div>
+          <div style={{ fontSize: 12, color: '#d3f5df' }}>{info?.organization_name ?? 'Güvenli bağlantı'}</div>
         </div>
         <span className="grow" />
-        <span className="row small" style={{ color: '#94bfa5' }}><Lock size={13} /> Şifreli ve kayıt altında bağlantı</span>
+        <span className="row small" style={{ color: '#d3f5df' }}><Lock size={13} /> Şifreli ve kayıt altında bağlantı</span>
       </header>
       <div className="portal-body">
         {error && !info && <Notice kind="error">{error}</Notice>}

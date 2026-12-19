@@ -8,9 +8,9 @@ import type { Role } from '../types';
 export function Logo({ size = 30 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="6" fill="#166534" />
+      <rect width="32" height="32" rx="6" fill="#1f9150" />
       <path d="M16 5l9 3.5v6.8c0 5.6-3.8 9.9-9 11.7-5.2-1.8-9-6.1-9-11.7V8.5L16 5z" fill="none" stroke="#fff" strokeWidth="2" />
-      <path d="M11.5 16.2l3.2 3.2 6-6.4" fill="none" stroke="#86efac" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M11.5 16.2l3.2 3.2 6-6.4" fill="none" stroke="#d9f99d" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
