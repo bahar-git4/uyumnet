@@ -1,0 +1,14 @@
+{
+  "name": "uyumnet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UyumNet — Kurumsal Sürdürülebilirlik, Uygunluk ve İzlenebilirlik Platformu",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "api": "npm --prefix backend run dev",
+    "web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend run build && npm --prefix backend start"
+  }
+}

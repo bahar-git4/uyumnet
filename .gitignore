@@ -1,0 +1,20 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+dist-ssr/
+
+# Gizli ayarlar (örnek dosya .env.example olarak depoda)
+.env
+.env.*
+!.env.example
+
+# Yerel veritabanı ve yüklenen dosyalar (npm run seed ile yeniden üretilir)
+backend/data/
+backend/storage/
+
+# Günlükler, editör ve işletim sistemi dosyaları
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
