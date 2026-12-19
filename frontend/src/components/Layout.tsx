@@ -8,7 +8,13 @@ import type { Role } from '../types';
 export function Logo({ size = 30 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="6" fill="#1f9150" />
+      <defs>
+        <linearGradient id="uyn-logo-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#0d4a2b" />
+          <stop offset="1" stopColor="#3cbf72" />
+        </linearGradient>
+      </defs>
+      <rect width="32" height="32" rx="6" fill="url(#uyn-logo-g)" />
       <path d="M16 5l9 3.5v6.8c0 5.6-3.8 9.9-9 11.7-5.2-1.8-9-6.1-9-11.7V8.5L16 5z" fill="none" stroke="#fff" strokeWidth="2" />
       <path d="M11.5 16.2l3.2 3.2 6-6.4" fill="none" stroke="#d9f99d" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
